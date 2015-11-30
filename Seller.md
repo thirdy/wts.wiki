@@ -1,0 +1,4 @@
+	offline							= 		online=
+	online							= 		online=x
+	bo								= 		buyout=x
+	nobo							= 		buyout=
