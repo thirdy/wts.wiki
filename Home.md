@@ -10,6 +10,6 @@ Welcome to the QIC wiki!
 [Itemtypes](https://github.com/thirdy/wts/wiki/Itemtypes)   
 [Leagues](https://github.com/thirdy/wts/wiki/Leagues)   
 [Seller](https://github.com/thirdy/wts/wiki/Seller)   
-[Sockets/Links](https://github.com/thirdy/wts/wiki/SocketsLinks)   
+[Sockets/Links](https://github.com/thirdy/wts/wiki/Sockets-Links)   
 [Sort](https://github.com/thirdy/wts/wiki/Sort)   
 [Uniques](https://github.com/thirdy/wts/wiki/Uniques)  
